@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bakım Aşaması</title>
+    <style>
+        body {
+            background-color: #1a1a1a; /* Koyu modern bir arka plan */
+            color: #ffffff;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+        }
+
+        p {
+            font-size: 1.1rem;
+            color: #aaaaaa;
+        }
+
+        /* Gizli Nokta Tasarımı */
+        .gizli-kapi {
+            color: inherit; /* Yazı rengiyle birebir aynı (Gri) */
+            text-decoration: none; /* Alt çizgi yok */
+            cursor: default; /* Mouse simgesi değişmez, gizli kalır */
+            display: inline-block;
+        }
+
+        /* Eğer yerini unutursan diye: üzerine gelince çok hafif parlar */
+        .gizli-kapi:hover {
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Web sitemiz şu anda bakım aşamasındadır.</h1>
+        <p>Anlayışınız için teşekkür ederiz
+            <a href="https://motowax.com.tr/" class="gizli-kapi">.</a>
+        </p>
+    </div>
+
+</body>
+</html>
